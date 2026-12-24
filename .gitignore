@@ -1,0 +1,63 @@
+# Python virtual environments
+**/airflow_venv*/
+**/venv/
+**/.venv/
+
+# Airflow
+**/airflow.cfg
+**/airflow.db*
+**/airflow-webserver.pid
+**/standalone_admin_password.txt
+**/webserver_config.py
+**/logs/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# dbt generated files
+**/target/
+**/dbt_packages/
+
+# Credentials
+**/.env
+**/.env.*
+**/profiles.yml
+**/snowflake_config.yaml
+**/*.pem
+**/*.key
+
+# Mac
+.DS_Store
+**/.DS_Store# Python virtual environments
+**/airflow_venv*/
+**/venv/
+**/.venv/
+
+# Airflow
+**/airflow.cfg
+**/airflow.db*
+**/airflow-webserver.pid
+**/standalone_admin_password.txt
+**/webserver_config.py
+**/logs/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# dbt generated files
+**/target/
+**/dbt_packages/
+
+# Credentials
+**/.env
+**/.env.*
+**/profiles.yml
+**/snowflake_config.yaml
+**/*.pem
+**/*.key
+
+# Mac
+.DS_Store
+**/.DS_Store
