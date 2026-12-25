@@ -1,0 +1,15 @@
+
+name: 'Ecommerce_Project_Tutorial'
+version: '1.0.0'
+config-version: 2
+
+profile: 'ecommerce'
+
+model-paths: ["models"]
+
+models:
+  Ecommerce_Project_Tutorial:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: view
