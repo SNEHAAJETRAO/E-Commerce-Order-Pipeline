@@ -1,3 +1,4 @@
-# E-Commerce-Order-Pipeline
-In this project I have created a virtual environment for airflow.
-An end-to-end data engineering project integrating Apache Airflow, dbt, and Snowflake to orchestrate data pipelines, transform data, and automate workflow execution with monitoring and failure notifications.
+
+# E-Commerce Order Monitoring Pipeline | Snowflake, dbt & Apache Airflow
+
+This project demonstrates an end-to-end **Data Engineering Pipeline** designed to monitor e-commerce orders and identify delayed shipments using **Snowflake, dbt, Apache Airflow, Python and SQL**. The pipeline starts by generating synthetic e-commerce order data and loading it into Snowflake, which serves as the central cloud data warehouse. dbt is used to transform raw data into structured, analytics-ready models, including staging and order status models. Apache Airflow orchestrates and schedules the end-to-end workflow through automated DAG execution, monitors order processing and identifies delayed orders based on defined SLA thresholds. The project also incorporates failure detection and email notification configuration to alert stakeholders about pipeline failures and operational issues. This project showcases practical skills in data ingestion, cloud data warehousing, data transformation, workflow orchestration, monitoring and pipeline automation.
